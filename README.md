@@ -1,2 +1,12 @@
-# ppt-design-fragments
-# ppt-design-fragments Personal high-quality visual asset library for presentations.  This repository collects curated color palettes, stylish cover layouts, geometric elements and background fragments for academic slides.  All assets are for personal non-commercial use, freely combinable for formal presentation design. 
+# 🦌 Leaf's PPT Design Fragments
+> Personal Academic Presentation Visual Asset Library
+
+🍃 About This Repository
+This curated collection includes reusable design elements for formal presentations:
+
+- 🌲 Curated color palettes
+- 🌳 Academic conference cover layouts
+- 🌵 Geometric design elements
+- 🪾 Stylish background fragments
+
+All assets are free for personal non-commercial use.
